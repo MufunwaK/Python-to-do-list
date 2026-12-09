@@ -14,7 +14,7 @@ A lightweight, persistent command-line To-Do list manager built with Python's st
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/python-todo-cli.git](https://github.com/YOUR_USERNAME/python-todo-cli.git)
+   git clone [https://github.com/YOUR_USERNAME/python-todo-cli.git](https://github.com/YOUR_USERNAME/Python-to-do-list.git)
    cd python-todo-cli
    ```
 
@@ -38,14 +38,6 @@ python todo.py list
 
 # Show all tasks (including completed)
 python todo.py list --all
-```
-
-Example output:
-```text
-ID   Status   Priority   Due Date     Task
-------------------------------------------------------------
-1    [ ]      High       2026-12-12   Push Python To-Do app to GitHub
-2    [ ]      Medium     -            Write unit tests with pytest
 ```
 
 ### Complete, delete, or clear tasks
