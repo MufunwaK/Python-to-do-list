@@ -14,7 +14,7 @@ A lightweight, persistent command-line To-Do list manager built with Python's st
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/python-todo-cli.git](https://github.com/YOUR_USERNAME/Python-to-do-list.git)
+   git clone [https://github.com/YOUR_USERNAME/Python-to-do-list.git](https://github.com/YOUR_USERNAME/Python-to-do-list.git)
    cd Python-to-do-list
    ```
 
